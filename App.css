@@ -1,0 +1,161 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  animation: App-logo-spin infinite 20s linear;
+  height: 40vmin;
+  pointer-events: none;
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.container {
+
+  padding: 20px;
+
+  text-align: left;
+
+}
+
+.grid {
+
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+  gap: 20px;
+
+}
+
+.card {
+
+  border: 1px solid #ccc;
+
+  padding: 15px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  background-color: white;
+
+  color: black;
+
+}
+
+.card:hover {
+
+  background-color: #f0f0f0;
+
+}
+
+button {
+
+  padding: 10px 15px;
+
+  margin-bottom: 15px;
+
+  cursor: pointer;
+
+}
+.App {
+  text-align: center;
+  padding: 20px;
+  font-family: Arial;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  background: #f2f2f2;
+  margin: 10px auto;
+  padding: 10px;
+  width: 300px;
+  border-radius: 8px;
+}
+
+/* Movie details spacing */
+.App p {
+  margin: 12px 0;
+  line-height: 1.6;
+}
+
+.App h1 {
+  margin-bottom: 20px;
+}
+
+/* Overview spacing */
+.App p strong {
+  display: inline-block;
+  margin-right: 5px;
+}
+
+/* Button spacing */
+.App button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.App {
+  max-width: 800px;
+  margin: auto;
+  padding: 40px;
+}
+
+.App p {
+  margin-bottom: 15px;
+  line-height: 1.7;
+}
+ul li {
+  padding: 12px;
+  margin-bottom: 8px;
+  background-color: #f4f4f4;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+ul li:hover {
+  background-color: #e0e0e0;
+  transform: scale(1.02);
+}
+.App h1 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
